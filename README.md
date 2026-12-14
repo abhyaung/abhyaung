@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://abhyaung.github.io/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/abhyaunghavale"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:abhyaunghavale@gmail.com"><img src="https://img.shields.io/badge/Email-312E81?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:abhyaung@gmail.com"><img src="https://img.shields.io/badge/Email-312E81?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://abhyaung.github.io/Abhyaung_Havale_Resume.pdf"><img src="https://img.shields.io/badge/Resume-06B6D4?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
 </p>
 
@@ -17,7 +17,7 @@ I am an AI-focused software engineer with 4+ years of experience building full-s
 
 ## What I am building
 
-At **[Built By The Trades](https://builtbythetrades.com/)**, I own engineering delivery for **Goose**, a production AI call-intelligence and sales-coaching platform for home-service businesses.
+At **[Built By The Trades](https://builtbythetrades.com/)**, I build voice AI and LLM features for **Goose**, a production AI call-intelligence and sales-coaching platform for home-service businesses, and the AI help layer across eight products.
 
 - Ship real-time voice and coaching experiences across **TypeScript, Next.js, Socket.IO, Deepgram, ElevenLabs, Anthropic, PostgreSQL, Redis, and BullMQ**.
 - Build secure multi-tenant systems with **RBAC, asynchronous workers, native mobile capture, observable failures, and production release gates**.
@@ -36,12 +36,13 @@ I care about the unglamorous parts that make AI useful: clear contracts, determi
 
 | Project | What it demonstrates | Core technologies |
 | --- | --- | --- |
+| **[Hey Goose Voice AI](https://abhyaung.github.io/#/projects/hey-goose-voice)** | Hands-free wake word, a road-noise-proof interrupt gate (false cut-offs 8/8 → 0/5) and sentence streaming (median wait −0.75 s), with the options weighed and test tables | TypeScript, Silero VAD, Deepgram, ElevenLabs, Claude |
 | **[Goose AI Call Intelligence](https://heygoose.app/)** | Production voice, transcription, LLM scoring, coaching, and operational follow-up | Next.js, TypeScript, PostgreSQL, Redis, BullMQ, Deepgram, ElevenLabs |
 | **[OnAir Control Panel](https://github.com/abhyaung/onair-control-panel)** | A local-first tablet control surface for Mac and Windows hardware and meeting controls | Python, Swift, C#, PWA, WebSockets, macOS APIs |
 | **[Field-to-Invoice AI](https://github.com/abhyaung/field-to-invoice-mvp)** | Converts field dictation into validated, deterministic invoice data without sending sensitive data to the cloud | FastAPI, React, TypeScript, Pydantic, Ollama, Whisper |
 | **[Local RAG Inference Engine](https://github.com/abhyaung/local-rag-inference-engine)** | Private document retrieval with asynchronous inference and request batching | Python, FastAPI, Llama 3, ChromaDB, asyncio |
 | **[Mortgage Eligibility AI](https://github.com/abhyaung/Mortgage_request_application_analyzer)** | A deployed full-stack AI decision-support experience | Next.js, TypeScript, React, Gemini, Vercel |
-| **[Threat Detection Engine](https://github.com/abhyaung/Threat-Detecting-AI-Model)** | Fine-tuned BERT classifier with documented performance and failure modes | PyTorch, Hugging Face, Docker, Streamlit |
+| **[Threat Detection Engine](https://github.com/abhyaung/Threat-Detecting-AI-Model)** | Solo fine-tuned BERT classifier: F1 0.79 on held-out dev, checkpoint chosen by validation loss, documented failure modes ([case study](https://abhyaung.github.io/#/projects/threat-identifier)) | PyTorch, Hugging Face, Docker, Streamlit |
 
 ## Technology map
 
@@ -88,8 +89,8 @@ I care about the unglamorous parts that make AI useful: clear contracts, determi
 ## Certifications
 
 <p align="center">
-  <a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/SWZGVR3CSBBEQ1WG"><img src="https://img.shields.io/badge/AWS_Certified-Solutions_Architect_Associate-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=232F3E" alt="AWS Certified Solutions Architect – Associate" /></a>
-  <a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/6a887880bc9a490c8d44d8a1926b19d0"><img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=232F3E" alt="AWS Certified Cloud Practitioner" /></a>
+  <a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/6a887880bc9a490c8d44d8a1926b19d0"><img src="https://img.shields.io/badge/AWS_Certified-Solutions_Architect_Associate-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=232F3E" alt="AWS Certified Solutions Architect – Associate" /></a>
+  <a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/SWZGVR3CSBBEQ1WG"><img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=232F3E" alt="AWS Certified Cloud Practitioner" /></a>
 </p>
 
 ## Beyond the code
